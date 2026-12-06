@@ -32,6 +32,13 @@ Native clients store raw access and refresh tokens in `expo-secure-store`. The w
 - Android Studio and an Android emulator for optional Android development
 - Xcode and CocoaPods for optional iOS development
 
+## Clone the repository
+
+``` powershell
+git clone https://github.com/umarw345-alt/DevOppers.git
+Set-Location DevOppers
+```
+
 ## Start the backend
 
 Create a local environment file from `.env.example`, then change `POSTGRES_PASSWORD` (and the two database URLs that contain it):
